@@ -1,0 +1,7 @@
+project_id               = "YOUR_GCP_PROJECT_ID"
+region                   = "us-central1"
+source_service_name      = "ambient-caller"
+destination_service_name = "ambient-backend"
+express_link_name        = "caller-to-backend-link"
+# Optional: after building lab/src-caller to Artifact Registry, set:
+# source_image = "us-central1-docker.pkg.dev/YOUR_GCP_PROJECT_ID/demo-repo/ambient-caller:v1"
