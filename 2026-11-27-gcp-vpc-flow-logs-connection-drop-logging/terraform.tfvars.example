@@ -1,0 +1,15 @@
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+prefix     = "flow-lab"
+
+# Deliberately small static port budget per VM (minimum 64) to trigger NAT_OUT_OF_PORTS
+nat_min_ports_per_vm = 64
+
+# Flow log controls
+aggregation_interval    = "INTERVAL_5_SEC"
+flow_sampling           = 1.0
+metadata                = "INCLUDE_ALL_METADATA"
+subnet_filter_expr      = "true"
+network_filter_expr     = "connection.protocol == 6"
+network_flow_logs_state = "DISABLED"
