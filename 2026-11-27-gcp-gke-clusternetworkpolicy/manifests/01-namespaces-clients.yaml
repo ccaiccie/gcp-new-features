@@ -1,0 +1,66 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: gemma-llm
+  labels:
+    tier: ai-core
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: client-ns
+  labels:
+    tier: app-frontend
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: untrusted-tenant
+  labels:
+    tier: untrusted
+---
+# Authorized Client Pod
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rag-agent-client
+  namespace: client-ns
+  labels:
+    app: rag-agent
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rag-agent
+  template:
+    metadata:
+      labels:
+        app: rag-agent
+    spec:
+      containers:
+      - name: client
+        image: curlimages/curl:latest
+        command: ["/bin/sh", "-c", "sleep 86400"]
+---
+# Rogue / Untrusted Probe Pod
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rogue-client
+  namespace: untrusted-tenant
+  labels:
+    app: rogue-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rogue-app
+  template:
+    metadata:
+      labels:
+        app: rogue-app
+    spec:
+      containers:
+      - name: probe
+        image: curlimages/curl:latest
+        command: ["/bin/sh", "-c", "sleep 86400"]

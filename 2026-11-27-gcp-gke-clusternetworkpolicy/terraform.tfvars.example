@@ -1,0 +1,7 @@
+project_id      = "your-gcp-project-id"
+region          = "us-west4"
+zone            = "us-west4-a"
+network_name    = "cnp-demo-vpc"
+subnet_name     = "cnp-main-subnet"
+cluster_name    = "cnp-demo-cluster"
+enable_tpu_pool = false

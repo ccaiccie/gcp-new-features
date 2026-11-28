@@ -1,0 +1,13 @@
+# Test manifest simulating a developer trying to allow all egress in gemma-llm.
+# Admin-tier block-metadata-server-global still overrides this and blocks 169.254.169.254/32.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: dev-allow-all-egress
+  namespace: gemma-llm
+spec:
+  podSelector: {}
+  policyTypes:
+  - Egress
+  egress:
+  - {}

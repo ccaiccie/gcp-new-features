@@ -1,0 +1,28 @@
+# Preview (Alpha): ClusterNetworkPolicy policy.networking.k8s.io/v1alpha2
+apiVersion: policy.networking.k8s.io/v1alpha2
+kind: ClusterNetworkPolicy
+metadata:
+  name: baseline-default-deny
+spec:
+  tier: Baseline
+  priority: 1000
+  subject:
+    namespaces: {}
+  ingress:
+  # 1. Allow DNS ingress cluster-wide so DNS resolution never breaks
+  - name: allow-dns-ingress
+    action: Accept
+    from:
+    - namespaces: {}
+    protocols:
+    - udp:
+        destinationPort:
+          number: 53
+    - tcp:
+        destinationPort:
+          number: 53
+  # 2. Default Deny all other ingress
+  - name: baseline-deny-cross-ns
+    action: Deny
+    from:
+    - namespaces: {}
