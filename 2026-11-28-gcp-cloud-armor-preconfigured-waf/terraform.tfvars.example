@@ -1,0 +1,21 @@
+# Copy this file to terraform.tfvars and set your sandbox project ID.
+# Both resource flags default to false so a default apply creates ZERO billable resources.
+
+project_id = "your-sandbox-project-id"
+region     = "us-central1"
+
+# Set to true only when you are ready to deploy and accept Cloud Armor charges.
+enable_security_policy = false
+enable_backend_service = false
+
+# Official recommended starting posture: preview mode ON, sensitivity level 1.
+enable_preview_mode = true
+waf_sensitivity     = 1
+
+# Optional CRS 4.22 SQLi signature opt-out example:
+# opt_out_sqli_rule_ids = [
+#   "owasp-crs-v042200-id942350-sqli",
+#   "owasp-crs-v042200-id942360-sqli"
+# ]
+
+enable_request_field_exclusion = false
