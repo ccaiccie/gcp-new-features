@@ -1,0 +1,22 @@
+# Copy this file to terraform.tfvars and replace YOUR_GCP_PROJECT_ID.
+#
+# COST WARNING:
+# Cloud IDS bills $1.50 USD per endpoint per hour until deleted,
+# plus $0.07 USD per gigabyte inspected (Packet Mirroring included).
+# Leave both opt-in flags set to false until you are ready to test and destroy immediately.
+
+project_id = "YOUR_GCP_PROJECT_ID"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+# Safe defaults: do NOT create billable Cloud IDS resources until explicitly enabled
+enable_cloud_ids        = false
+enable_packet_mirroring = false
+
+# Optional tuning when you opt in
+severity          = "INFORMATIONAL"
+threat_exceptions = []
+mirror_tags       = ["ids-inspected"]
+filter_protocols  = ["tcp"]
+filter_cidr_ranges = ["0.0.0.0/0"]
+filter_direction  = "BOTH"
