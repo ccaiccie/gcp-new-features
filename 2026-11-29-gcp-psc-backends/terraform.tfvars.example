@@ -1,0 +1,29 @@
+# Copy this file to terraform.tfvars and replace placeholder values before running.
+# Do NOT commit terraform.tfvars with real project IDs or environment details.
+
+project_id = "your-consumer-project-id"
+region     = "us-central1"
+
+# Safe-by-default flags: keep both false for a zero-cost dry run.
+# Set to true only when you are ready to provision billable GCP resources.
+enable_psc_backend   = false
+enable_load_balancer = false
+
+name_prefix          = "psc-backend-lab"
+network_self_link    = "default"
+subnetwork_self_link = "default"
+
+# Published service attachment URI from the service producer:
+# projects/SERVICE_PROJECT/regions/REGION/serviceAttachments/SERVICE_NAME
+# Or a supported global Google API endpoint (for example: storage.googleapis.com)
+psc_target_service = "projects/producer-project-id/regions/us-central1/serviceAttachments/example-service"
+
+# Optional: only needed when targeting a multi-port Internal passthrough NLB producer
+producer_port = ""
+
+# Required only when enable_load_balancer = true
+ssl_certificate_self_link = "projects/your-consumer-project-id/global/sslCertificates/example-cert"
+
+# Optional policy controls on the consumer load balancer
+cloud_armor_security_policy = null
+ssl_policy_self_link        = null
