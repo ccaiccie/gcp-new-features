@@ -58,3 +58,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-29-gcp-psc-backends](./2026-11-29-gcp-psc-backends) | Google Cloud Private Service Connect Backends: Load Balancer Policy, Failover, Pricing and Lab | Upload pending |
 | [2026-11-29-gcp-psc-interfaces](./2026-11-29-gcp-psc-interfaces) | Google Cloud Private Service Connect Interfaces Explained: Network Attachments, Routing and Lab | Upload pending |
 | [2026-11-29-gcp-hybrid-neg](./2026-11-29-gcp-hybrid-neg) | Google Cloud Hybrid Connectivity NEGs Explained: Routing, Health Checks, Pricing & Terraform Lab | Upload pending |
+| [2026-11-29-gcp-service-extensions](./2026-11-29-gcp-service-extensions) | Google Cloud Service Extensions: Edge, Route, Authz & Traffic Extensions + Terraform Lab | Upload pending |

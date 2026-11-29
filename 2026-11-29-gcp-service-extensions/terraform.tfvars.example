@@ -1,0 +1,24 @@
+# Copy this file to terraform.tfvars and edit only when you are ready to opt in.
+# By default, all creation flags are false so `terraform apply` creates ZERO billable resources.
+
+project_id = "your-gcp-project-id"
+region     = "us-west1"
+prefix     = "svc-ext-lab"
+
+# Safe-by-default gates: keep false until you explicitly want to deploy in a sandbox project.
+enable_load_balancer     = false
+enable_service_extension = false
+enable_route_extension   = false
+enable_authz_extension   = false
+
+# Official default for fail_open is false (fail closed / HTTP 500 on error or timeout).
+fail_open         = false
+callout_timeout   = "0.1s"
+callout_authority = "ext.example.com"
+
+# Regional AuthzExtension wire format: EXT_PROC_GRPC (default) or EXT_AUTHZ_GRPC
+authz_wire_format = "EXT_PROC_GRPC"
+
+# Optional: point to your own same-project HTTP2 callout backend service self_link.
+# Cross-project referencing between extensions and forwarding rules is not supported.
+callout_backend_service_self_link = ""

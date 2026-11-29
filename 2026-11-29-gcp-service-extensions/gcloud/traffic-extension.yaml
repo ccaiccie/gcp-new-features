@@ -1,0 +1,22 @@
+name: svc-ext-lab-traffic
+forwardingRules:
+  - https://www.googleapis.com/compute/v1/projects/PROJECT_ID/regions/us-west1/forwardingRules/svc-ext-lab-fr
+loadBalancingScheme: INTERNAL_MANAGED
+extensionChains:
+  - name: "chain1"
+    matchCondition:
+      celExpression: 'request.path.startsWith("/api")'
+    extensions:
+      - name: "traffic-callout-1"
+        authority: ext.example.com
+        service: https://www.googleapis.com/compute/v1/projects/PROJECT_ID/regions/us-west1/backendServices/svc-ext-lab-callout-backend
+        failOpen: false
+        timeout: "0.1s"
+        supportedEvents:
+          - REQUEST_HEADERS
+          - RESPONSE_HEADERS
+        forwardHeaders:
+          - x-request-id
+        forwardAttributes:
+          - request.host
+          - request.path

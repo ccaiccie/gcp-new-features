@@ -1,0 +1,17 @@
+name: svc-ext-lab-edge
+forwardingRules:
+  - https://www.googleapis.com/compute/v1/projects/PROJECT_ID/global/forwardingRules/GLOBAL_EXTERNAL_ALB_FR
+loadBalancingScheme: EXTERNAL_MANAGED
+extensionChains:
+  - name: "edge-chain1"
+    matchCondition:
+      celExpression: 'request.host == "example.com"'
+    extensions:
+      - name: "edge-plugin-1"
+        service: projects/PROJECT_ID/locations/global/wasmPlugins/WASM_PLUGIN_NAME
+        failOpen: false
+        supportedEvents:
+          - REQUEST_HEADERS
+        forwardAttributes:
+          - request.host
+          - request.path

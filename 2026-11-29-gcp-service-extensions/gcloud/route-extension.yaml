@@ -1,0 +1,19 @@
+name: svc-ext-lab-route
+forwardingRules:
+  - https://www.googleapis.com/compute/v1/projects/PROJECT_ID/regions/us-west1/forwardingRules/svc-ext-lab-fr
+loadBalancingScheme: INTERNAL_MANAGED
+extensionChains:
+  - name: "route-chain1"
+    matchCondition:
+      celExpression: 'request.path.startsWith("/route-test")'
+    extensions:
+      - name: "route-callout-1"
+        authority: ext.example.com
+        service: https://www.googleapis.com/compute/v1/projects/PROJECT_ID/regions/us-west1/backendServices/svc-ext-lab-callout-backend
+        failOpen: false
+        timeout: "0.1s"
+        supportedEvents:
+          - REQUEST_HEADERS
+        forwardAttributes:
+          - request.host
+          - request.path

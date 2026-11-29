@@ -1,0 +1,9 @@
+name: svc-ext-lab-authz
+authority: ext.example.com
+loadBalancingScheme: INTERNAL_MANAGED
+service: https://www.googleapis.com/compute/v1/projects/PROJECT_ID/regions/us-west1/backendServices/svc-ext-lab-callout-backend
+forwardHeaders:
+  - Authorization
+failOpen: false
+timeout: "0.1s"
+wireFormat: EXT_PROC_GRPC
