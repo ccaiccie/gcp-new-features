@@ -1,0 +1,26 @@
+# Copy this file to terraform.tfvars and set your own project_id.
+# Default flags keep all billable resources disabled.
+
+project_id   = "your-gcp-project-id"
+region       = "us-central1"
+zone         = "us-central1-a"
+network_name = "hybrid-demo-vpc"
+
+# Safe-by-default switches: leave false for a zero-cost dry run.
+create_vpc           = false
+enable_hybrid_neg    = false
+enable_load_balancer = false
+
+# Example non-GCP private endpoints reachable via Cloud VPN or Cloud Interconnect.
+hybrid_endpoints = {
+  onprem-app-1 = {
+    ip_address = "10.200.10.10"
+    port       = 8080
+  }
+  onprem-app-2 = {
+    ip_address = "10.200.10.11"
+    port       = 8080
+  }
+}
+
+max_rate_per_endpoint = 100
