@@ -61,4 +61,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-29-gcp-service-extensions](./2026-11-29-gcp-service-extensions) | Google Cloud Service Extensions: Edge, Route, Authz & Traffic Extensions + Terraform Lab | Upload pending |
 | [2026-11-29-gcp-protocol-forwarding](./2026-11-29-gcp-protocol-forwarding) | Google Cloud Protocol Forwarding Explained: Target Instances, Protocols, Pricing & Terraform Lab | Upload pending |
 | [2026-11-29-gcp-gke-granular-nat](./2026-11-29-gcp-gke-granular-nat) | GKE Granular NAT (Preview): Per-Namespace Cloud NAT Egress IPs, Link-Local SNAT & Lab | Upload pending |
-| [2026-11-29-gcp-cloud-dns-peering](./2026-11-29-gcp-cloud-dns-peering) | Google Cloud DNS Peering: Consumer & Producer Zones, Limits, Pricing & Terraform Lab | Upload pending |
+| [2026-11-29-gcp-cloud-dns-peering](./2026-11-29-gcp-cloud-dns-peering) | Google Cloud DNS Peering: Consumer & Producer Zones, Limits, Pricing & Terraform Lab | [YouTube](https://youtu.be/NG-NYzu_Y8Y) |
