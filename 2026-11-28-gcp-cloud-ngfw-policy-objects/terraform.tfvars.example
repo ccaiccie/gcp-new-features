@@ -1,0 +1,13 @@
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+prefix     = "ngfw-obj-lab"
+
+# Cloud NGFW Standard rules (FQDN and Geolocation) bill $0.0193 per GiB of
+# north-south traffic evaluated by those rules. Keep false until you are ready
+# to test Standard-tier objects, and destroy the lab immediately after testing.
+enable_ngfw_standard_rules = false
+
+# Used only when enable_ngfw_standard_rules = true:
+allowed_egress_fqdns       = ["example.com"]
+denied_egress_region_codes = ["SG", "PL"]
