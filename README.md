@@ -52,3 +52,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-28-gcp-cloud-dns-policy-rules](./2026-11-28-gcp-cloud-dns-policy-rules) | Google Cloud DNS response policies and rules: local-data, bypass, official limits, and an opt-in Terraform lab | Upload pending |
 | [2026-11-28-gcp-cloud-dns-armor](2026-11-28-gcp-cloud-dns-armor) | Google Cloud DNS Armor Explained: Architecture, Scope, Pricing and Safe Terraform Lab | Upload pending |
 | [2026-11-28-gcp-cloud-ids](./2026-11-28-gcp-cloud-ids) | Google Cloud IDS: architecture, capacity, pricing, logging, and an opt-in Terraform lab | Upload pending |
+| [2026-11-28-gcp-cloud-ngfw-tls-inspection](./2026-11-28-gcp-cloud-ngfw-tls-inspection) | Google Cloud NGFW TLS inspection: architecture, policies, official limits, pricing, and an opt-in Terraform lab | Upload pending |
