@@ -1,0 +1,18 @@
+# Copy this file to terraform.tfvars and set your own project_id.
+# By default all creation flags are false so `terraform apply` creates ZERO billable resources.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+
+# Safe defaults (zero billable resources):
+enable_network        = false
+enable_dns_peering    = false
+enable_inbound_policy = false
+enable_dns_logging    = false
+
+# Optional customization when you opt in:
+# name_prefix          = "dnspeer-lab"
+# producer_subnet_cidr = "10.30.0.0/24"
+# consumer_subnet_cidr = "10.20.0.0/24"
+# private_dns_name     = "corp.example.internal."
+# sample_app_ip        = "10.30.0.10"

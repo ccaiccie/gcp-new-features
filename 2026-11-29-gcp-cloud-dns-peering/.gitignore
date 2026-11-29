@@ -1,0 +1,13 @@
+# Terraform local state and plugin caches
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Local variable files and credentials
+terraform.tfvars
+*.auto.tfvars
+*.json
+!terraform.tfvars.example
