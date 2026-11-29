@@ -1,0 +1,31 @@
+# Copy this file to terraform.tfvars and set your own Google Cloud project ID.
+#
+# COST WARNING:
+# DNS Armor bills by official usage units until the detector is removed,
+# and threat findings are written to Cloud Logging (billed separately).
+# There is no free tier for Cloud DNS.
+#
+# Leave enable_dns_armor_detector = false for a zero-cost dry run.
+# Change to true ONLY when you are ready to test, and run `terraform destroy`
+# immediately after verifying.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+
+# Explicit opt-in switch (MUST be set to true to create the detector)
+enable_dns_armor_detector = false
+
+detector_name = "lab-dns-armor-detector"
+
+# Optional: exclude existing VPC networks (up to 100 per project)
+# Format: projects/{project}/global/networks/{name}
+excluded_networks = []
+
+# Optional: create a small empty VPC to test the excluded_networks argument
+create_sample_excluded_vpc = false
+sample_excluded_vpc_name   = "lab-dns-armor-excluded-vpc"
+
+labels = {
+  environment = "lab"
+  purpose     = "dns-armor-walkthrough"
+}
