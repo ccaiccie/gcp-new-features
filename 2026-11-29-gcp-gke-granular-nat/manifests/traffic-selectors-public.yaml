@@ -1,0 +1,41 @@
+kind: TrafficSelector
+apiVersion: networking.gke.io/v2
+metadata:
+  name: ns-red-public-route
+  annotations:
+    cloud.google.com/cloud-nat: '{"nat-external-ips":"nat-ip-1"}'
+spec:
+  action:
+    kind: CloudNATGateway
+    name: cloud-nat-public-managed
+  subject:
+    pods:
+      namespaceSelector:
+        matchLabels:
+          app: namespace-red-app
+  egress:
+    to:
+      ipBlock:
+        cidrs:
+          - 0.0.0.0/0
+---
+kind: TrafficSelector
+apiVersion: networking.gke.io/v2
+metadata:
+  name: ns-green-public-route
+  annotations:
+    cloud.google.com/cloud-nat: '{"nat-external-ips":"nat-ip-2"}'
+spec:
+  action:
+    kind: CloudNATGateway
+    name: cloud-nat-public-managed
+  subject:
+    pods:
+      namespaceSelector:
+        matchLabels:
+          app: namespace-green-app
+  egress:
+    to:
+      ipBlock:
+        cidrs:
+          - 0.0.0.0/0

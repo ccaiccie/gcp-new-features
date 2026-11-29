@@ -1,0 +1,16 @@
+# Copy to terraform.tfvars to customize.
+# Safe-by-default: all flags below are false so `terraform apply` creates
+# ZERO billable GKE, Cloud NAT, Cloud Router, or static IP resources.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+enable_network             = false
+enable_private_nat_subnets = false
+enable_cluster             = false
+enable_granular_nat        = false
+
+# Granular NAT (Preview) requires GKE 1.37.1-gke.2611000 or later.
+gke_version       = "1.37.1-gke.2611000"
+node_machine_type = "e2-medium"

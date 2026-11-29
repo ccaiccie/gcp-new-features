@@ -1,0 +1,27 @@
+# Replace PROJECT_ID, REGION, and ROUTER_NAME before applying.
+# Example:
+#   sed -e "s/PROJECT_ID/${PROJECT_ID}/g" -e "s/REGION/${REGION}/g" -e "s/ROUTER_NAME/${ROUTER_NAME}/g" \
+#     manifests/cloud-nat-public.yaml | kubectl apply -f -
+kind: CloudNATGateway
+apiVersion: networking.gke.io/v1
+metadata:
+  name: cloud-nat-public-managed
+spec:
+  type: Public
+  cloudRouter:
+    name: projects/PROJECT_ID/regions/REGION/routers/ROUTER_NAME
+  publicNATOptions:
+    defaultExternalIPs:
+      - name: nat-ip-default
+  connectionOptions:
+    udpTimeoutSeconds: 30
+    tcpEstablishedTimeoutSeconds: 1200
+    tcpTransitoryTimeoutSeconds: 30
+    tcpTimeWaitSeconds: 120
+    icmpTimeoutSeconds: 30
+  portOptions:
+    minPortsPerVM: 32
+    maxPortsPerVM: 65536
+  logOptions:
+    enable: true
+    filter: ALL

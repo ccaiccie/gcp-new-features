@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ns-red
+  labels:
+    app: namespace-red-app
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ns-green
+  labels:
+    app: namespace-green-app
