@@ -1,0 +1,20 @@
+# Copy this file to terraform.tfvars and fill in your Google Cloud project ID.
+# Do NOT commit terraform.tfvars to version control.
+
+project_id       = "your-gcp-project-id"
+vpc_network_name = "default"
+
+# COST WARNING:
+# Cloud DNS has no free tier and bills for lookups and other items on
+# https://cloud.google.com/dns/pricing.
+# Leave this false to verify `terraform plan` with zero resources created.
+# Change to true ONLY when you are ready to create the practice response policy,
+# and run `terraform destroy` immediately after testing.
+create_response_policy = false
+
+response_policy_name = "nt-demo-response-policy"
+wildcard_dns_name    = "*.internal-demo.example."
+bypass_dns_name      = "bypass.internal-demo.example."
+local_data_ipv4_addresses = [
+  "192.0.2.10"
+]
