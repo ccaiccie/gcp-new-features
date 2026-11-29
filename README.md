@@ -54,3 +54,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-28-gcp-cloud-ids](./2026-11-28-gcp-cloud-ids) | Google Cloud IDS: architecture, capacity, pricing, logging, and an opt-in Terraform lab | Upload pending |
 | [2026-11-28-gcp-cloud-ngfw-tls-inspection](./2026-11-28-gcp-cloud-ngfw-tls-inspection) | Google Cloud NGFW TLS inspection: architecture, policies, official limits, pricing, and an opt-in Terraform lab | Upload pending |
 | [2026-11-28-gcp-cloud-armor-preconfigured-waf](./2026-11-28-gcp-cloud-armor-preconfigured-waf) | Google Cloud Armor preconfigured WAF rules: OWASP CRS versions, sensitivity, signature exclusions, pricing, and an opt-in Terraform lab | Upload pending |
+| [2026-11-29-gcp-service-connection-policy](./2026-11-29-gcp-service-connection-policy) | Google Cloud Service Connection Policies Explained: Automated PSC, Limits, Pricing and Terraform Lab | Upload pending |

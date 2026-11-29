@@ -1,0 +1,27 @@
+# Copy this file to terraform.tfvars and set your own project_id.
+# By default, all creation flags are false so terraform apply creates ZERO cloud resources.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+
+# Safe-by-default flags (change to true ONLY when you are ready to deploy and accept GCP charges):
+enable_required_apis             = false
+enable_network_foundation        = false
+enable_service_connection_policy = false
+
+# Consumer network and regular subnet dedicated to PSC endpoint IPs:
+network_name = "consumer-scp-vpc"
+subnet_name  = "psc-endpoint-alloc-subnet"
+subnet_cidr  = "10.42.10.0/24"
+
+# Service connection policy settings:
+policy_name          = "cloud-sql-scp-us-central1"
+service_class        = "google-cloud-sql"
+psc_connection_limit = 5
+
+# Optional custom service instance scope (supported Google services only):
+use_custom_service_instance_scope = false
+allowed_resource_hierarchy_levels = [
+  # "projects/your-db-service-project-id",
+  # "folders/123456789012",
+]
