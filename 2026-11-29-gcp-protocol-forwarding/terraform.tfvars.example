@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and set your own project_id before opting in.
+# By default, enable_network and enable_protocol_forwarding are false so
+# terraform plan / terraform apply creates ZERO billable resources.
+
+project_id                 = "your-gcp-project-id"
+region                     = "us-central1"
+zone                       = "us-central1-a"
+name_prefix                = "pf-lab"
+enable_network             = false
+enable_protocol_forwarding = false
+forwarding_mode            = "EXTERNAL" # EXTERNAL, INTERNAL, or BOTH
+allowed_source_cidrs       = ["198.51.100.10/32"]
