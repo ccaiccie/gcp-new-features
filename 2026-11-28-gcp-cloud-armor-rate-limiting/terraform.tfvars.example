@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars and set your Google Cloud project ID.
+# Do NOT commit terraform.tfvars with real project IDs or secrets.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+# COST WARNING:
+# Keep false to create only the free VPC, subnet, and firewall rule.
+# Set to true ONLY when you are ready to create the billable Compute Engine VM,
+# Global External Application Load Balancer, and Cloud Armor security policy.
+create_billable_lb_and_policy = false
+
+# Rate-limiting parameters for rule priority 1000
+rate_limit_count        = 100
+rate_limit_interval_sec = 60
+rule_preview_mode       = true
