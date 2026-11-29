@@ -56,3 +56,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-28-gcp-cloud-armor-preconfigured-waf](./2026-11-28-gcp-cloud-armor-preconfigured-waf) | Google Cloud Armor preconfigured WAF rules: OWASP CRS versions, sensitivity, signature exclusions, pricing, and an opt-in Terraform lab | Upload pending |
 | [2026-11-29-gcp-service-connection-policy](./2026-11-29-gcp-service-connection-policy) | Google Cloud Service Connection Policies Explained: Automated PSC, Limits, Pricing and Terraform Lab | Upload pending |
 | [2026-11-29-gcp-psc-backends](./2026-11-29-gcp-psc-backends) | Google Cloud Private Service Connect Backends: Load Balancer Policy, Failover, Pricing and Lab | Upload pending |
+| [2026-11-29-gcp-psc-interfaces](./2026-11-29-gcp-psc-interfaces) | Google Cloud Private Service Connect Interfaces Explained: Network Attachments, Routing and Lab | Upload pending |

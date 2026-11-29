@@ -1,0 +1,18 @@
+# Copy this file to terraform.tfvars and fill in your own project IDs.
+# Both opt-in flags default to false so a default apply creates zero billable resources.
+
+consumer_project_id = "your-consumer-project-id"
+producer_project_id = "your-producer-project-id"
+
+region = "us-central1"
+zone   = "us-central1-a"
+
+# Safe-by-default gates (set both to true only when ready to deploy and test, then destroy)
+enable_network_attachment = false
+enable_psc_interface      = false
+
+# Optional settings
+connection_preference = "ACCEPT_MANUAL"
+producer_subnet_cidr  = "10.10.0.0/24"
+consumer_subnet_cidr  = "10.20.0.0/24"
+machine_type          = "e2-medium"
