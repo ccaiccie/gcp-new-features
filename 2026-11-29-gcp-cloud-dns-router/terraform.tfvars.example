@@ -1,0 +1,22 @@
+# Copy to terraform.tfvars (do not commit real credentials) and update values before enabling flags.
+project_id = "example-project-id"
+region     = "us-central1"
+
+# Safe-by-default flags: keep false unless you intentionally want to create billable GCP resources.
+enable_network = false
+enable_dns     = false
+enable_router  = false
+
+# VPC dynamic routing mode: "REGIONAL" or "GLOBAL"
+dynamic_routing_mode = "REGIONAL"
+
+# Replace RFC 5737 placeholders with reachable RFC 1918 on-premises DNS IPs before enabling DNS forwarding.
+onprem_dns_targets = ["198.51.100.53", "198.51.100.54"]
+
+# Cloud Router BGP parameters
+cloud_router_asn              = 64512
+peer_asn                      = 65001
+peer_gateway_ip               = "203.0.113.1"
+bgp_interface_cidr            = "169.254.1.1/30"
+bgp_peer_ip                   = "169.254.1.2"
+bgp_advertised_route_priority = 100
