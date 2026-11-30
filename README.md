@@ -66,4 +66,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-29-gcp-cloud-router-bfd](./2026-11-29-gcp-cloud-router-bfd) | Google Cloud Router BFD: Interconnect Failover, Timers, Limits & Safe Terraform Lab | [YouTube](https://youtu.be/3UYQW0XUCxI) |
 | [2026-11-29-gcp-firewall-rules-logging](./2026-11-29-gcp-firewall-rules-logging) | Google Cloud Firewall Rules Logging: Allow vs Deny, Metadata, Limits & Safe Lab | [YouTube](https://youtu.be/HEVaEq3QGF4) |
 | [2026-11-30-gcp-internal-ranges](./2026-11-30-gcp-internal-ranges) | Google Cloud Internal Ranges: VPC IPAM Reservations, Peering & Safe Lab | [YouTube](https://youtu.be/XnTqFthzs-w) |
-| [2026-11-30-gcp-router-advertised-routes](./2026-11-30-gcp-router-advertised-routes) | Google Cloud Router Custom Advertised Routes: IP Ranges, Priorities & Safe Terraform Lab | Upload pending |
+| [2026-11-30-gcp-router-advertised-routes](./2026-11-30-gcp-router-advertised-routes) | Google Cloud Router Custom Advertised Routes: IP Ranges, Priorities & Safe Terraform Lab | [YouTube](https://youtu.be/HeKqnG87vXs) |
