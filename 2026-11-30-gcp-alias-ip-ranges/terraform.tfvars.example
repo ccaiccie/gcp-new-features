@@ -1,0 +1,19 @@
+# Copy to terraform.tfvars and fill in your own project_id before opting in.
+# Keep all enable_* flags false for a zero-cost dry run.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+# Safe-by-default flags: change to true only when you are ready to create resources
+# and accept standard Google Cloud Compute Engine / VPC charges.
+enable_network     = false
+enable_vm          = false
+enable_external_ip = false
+
+# Subnet and alias IP CIDR ranges (RFC 1918 private space)
+primary_subnet_cidr   = "10.20.0.0/24"
+secondary_range_name  = "services-secondary"
+secondary_subnet_cidr = "10.30.0.0/20"
+primary_alias_cidr    = "10.20.0.100/32"
+secondary_alias_cidr  = "10.30.1.0/28"

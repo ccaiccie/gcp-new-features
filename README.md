@@ -68,3 +68,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-30-gcp-internal-ranges](./2026-11-30-gcp-internal-ranges) | Google Cloud Internal Ranges: VPC IPAM Reservations, Peering & Safe Lab | [YouTube](https://youtu.be/XnTqFthzs-w) |
 | [2026-11-30-gcp-router-advertised-routes](./2026-11-30-gcp-router-advertised-routes) | Google Cloud Router Custom Advertised Routes: IP Ranges, Priorities & Safe Terraform Lab | [YouTube](https://youtu.be/HeKqnG87vXs) |
 | [2026-11-30-gcp-hybrid-subnets](./2026-11-30-gcp-hybrid-subnets) | Google Cloud Hybrid Subnets: On-Prem Ranges in VPC and Safe Lab | [YouTube](https://youtu.be/mKdbKo1n8aY) |
+| [2026-11-30-gcp-alias-ip-ranges](./2026-11-30-gcp-alias-ip-ranges) | Google Cloud Alias IP Ranges: Secondary Addresses and Safe Lab | Upload pending |
