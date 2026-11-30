@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars to customize.
+# All creation and logging flags default to false (zero billable resources).
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+lab_prefix = "fw-log-lab"
+
+# Opt-in flags (set to true only when you are ready to deploy and test)
+enable_vpc_network             = false
+enable_vpc_allow_rule          = false
+enable_vpc_deny_rule           = false
+enable_vpc_rule_logging        = false
+vpc_logging_metadata           = "INCLUDE_ALL_METADATA" # or "EXCLUDE_ALL_METADATA"
+enable_network_firewall_policy = false
+enable_policy_rule_logging     = false
+enable_log_sink                = false
+log_sink_destination           = ""
