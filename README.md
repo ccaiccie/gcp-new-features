@@ -64,4 +64,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-29-gcp-cloud-dns-peering](./2026-11-29-gcp-cloud-dns-peering) | Google Cloud DNS Peering: Consumer & Producer Zones, Limits, Pricing & Terraform Lab | [YouTube](https://youtu.be/NG-NYzu_Y8Y) |
 | [2026-11-29-gcp-cloud-nat-dynamic-port-allocation](./2026-11-29-gcp-cloud-nat-dynamic-port-allocation) | Cloud NAT Dynamic Port Allocation vs Endpoint-Independent Mapping: Defaults, Tradeoffs & Safe Lab | [YouTube](https://youtu.be/EOh0nIuqtD4) |
 | [2026-11-29-gcp-cloud-router-bfd](./2026-11-29-gcp-cloud-router-bfd) | Google Cloud Router BFD: Interconnect Failover, Timers, Limits & Safe Terraform Lab | [YouTube](https://youtu.be/3UYQW0XUCxI) |
-| [2026-11-29-gcp-firewall-rules-logging](./2026-11-29-gcp-firewall-rules-logging) | Google Cloud Firewall Rules Logging: Allow vs Deny, Metadata, Limits & Safe Lab | Upload pending |
+| [2026-11-29-gcp-firewall-rules-logging](./2026-11-29-gcp-firewall-rules-logging) | Google Cloud Firewall Rules Logging: Allow vs Deny, Metadata, Limits & Safe Lab | [YouTube](https://youtu.be/HEVaEq3QGF4) |
