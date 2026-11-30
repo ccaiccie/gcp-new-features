@@ -1,0 +1,29 @@
+# Copy to terraform.tfvars only if you want to customize values.
+# Keep enable_network = false and enable_router = false for zero-resource dry runs.
+
+project_id = "your-gcp-lab-project-id"
+region     = "us-central1"
+
+# Safe-by-default switches (set both to true ONLY if you explicitly opt in)
+enable_network = false
+enable_router  = false
+
+routing_mode        = "REGIONAL"
+router_asn          = 64514
+advertise_mode      = "CUSTOM"
+include_all_subnets = true
+
+custom_advertised_ip_ranges = [
+  {
+    range       = "199.36.153.4/30"
+    description = "Private Google Access restricted.googleapis.com VIPs"
+  },
+  {
+    range       = "35.199.192.0/19"
+    description = "Cloud DNS forwarding source range"
+  },
+  {
+    range       = "10.240.0.0/16"
+    description = "Lab summary prefix example"
+  }
+]
