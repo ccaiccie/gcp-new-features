@@ -1,0 +1,29 @@
+# Copy this file to terraform.tfvars and adjust only when ready to opt in.
+# All enable_* flags default to false so terraform apply creates ZERO resources by default.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+
+# Safe-by-default opt-in flags (keep false for zero-cost dry runs)
+enable_vpc           = false
+enable_hybrid_subnet = false
+enable_firewall_rule = false
+enable_cloud_router  = false
+
+vpc_name          = "hybrid-migration-vpc"
+subnet_name       = "hybrid-migration-subnet"
+shared_cidr_block = "192.0.2.0/24"
+
+# Set to true during active migration; flip to false to disable hybrid subnet routing afterward
+allow_subnet_cidr_routes_overlap = true
+
+cloud_router_name = "hybrid-migration-router"
+cloud_router_asn  = 64512
+
+# Example /32 host route advertisement for a migrated VM (empty until a VM is migrated)
+migrated_vm_custom_advertisements = [
+  # {
+  #   range       = "192.0.2.10/32"
+  #   description = "Migrated app VM 1"
+  # }
+]
