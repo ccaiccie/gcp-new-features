@@ -1,0 +1,28 @@
+# Copy this file to terraform.tfvars only if you intend to opt in against a
+# real Google Cloud project with an existing Dataplane v2 Interconnect VLAN
+# attachment and a matching on-premises BGP/BFD peer.
+
+project_id   = "your-gcp-project-id"
+region       = "us-central1"
+network_name = "default"
+
+# Keep all three flags false for a safe zero-resource dry run:
+create_cloud_router = false
+create_bgp_peer     = false
+enable_bfd          = false
+
+# Fill in only if create_bgp_peer = true (must be Dataplane version 2):
+router_name                  = "cr-bfd-lab"
+cloud_router_asn             = 64512
+interconnect_attachment_name = "your-dataplane-v2-vlan-attachment"
+router_interface_name        = "if-interconnect-bfd"
+router_interface_ip_range    = "169.254.10.1/29"
+bgp_peer_name                = "peer-onprem-bfd"
+peer_ip_address              = "169.254.10.2"
+peer_asn                     = 65001
+advertised_route_priority    = 100
+
+# Official Cloud Router defaults and minima (1000 ms x 5 = 5 seconds):
+bfd_min_transmit_interval = 1000
+bfd_min_receive_interval  = 1000
+bfd_multiplier            = 5
