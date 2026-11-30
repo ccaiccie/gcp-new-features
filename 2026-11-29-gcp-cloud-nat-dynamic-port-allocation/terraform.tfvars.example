@@ -1,0 +1,35 @@
+# Safe-by-default example variables.
+# Running `terraform apply` with these defaults creates ZERO billable resources.
+# Copy to `terraform.tfvars` and set the `enable_*` flags to `true` only when ready to deploy.
+
+project_id  = "your-gcp-project-id"
+region      = "us-central1"
+name_prefix = "cnat-dpa-lab"
+
+# All opt-in flags default to false:
+enable_vpc                          = false
+enable_cloud_router                 = false
+enable_cloud_nat                    = false
+enable_dynamic_port_allocation      = false
+enable_endpoint_independent_mapping = false
+
+# Port sizing (powers of 2):
+min_ports_per_vm = 64
+max_ports_per_vm = 4096
+
+# --- Scenario A: Dynamic Port Allocation (uncomment to opt in) ---
+# enable_vpc                          = true
+# enable_cloud_router                 = true
+# enable_cloud_nat                    = true
+# enable_dynamic_port_allocation      = true
+# enable_endpoint_independent_mapping = false
+# min_ports_per_vm                    = 32
+# max_ports_per_vm                    = 4096
+
+# --- Scenario B: Static Port Allocation + Endpoint-Independent Mapping (uncomment to opt in) ---
+# enable_vpc                          = true
+# enable_cloud_router                 = true
+# enable_cloud_nat                    = true
+# enable_dynamic_port_allocation      = false
+# enable_endpoint_independent_mapping = true
+# min_ports_per_vm                    = 256
