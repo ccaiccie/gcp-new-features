@@ -1,0 +1,25 @@
+# Copy this file to terraform.tfvars and set your own project_id.
+# Every enable_* flag defaults to false. Change only the ones you want to test.
+
+project_id  = "your-gcp-project-id"
+region      = "us-central1"
+name_prefix = "nt-ipam"
+
+# Safe-by-default switches (keep false for a zero-resource plan)
+enable_vpc_network         = false
+enable_specific_ipv4_range = false
+enable_auto_ipv4_range     = false
+enable_external_ipv6_range = false
+enable_overlap_ipv4_range  = false
+enable_peer_ipv4_range     = false
+
+# Optional overrides if you opt in
+specific_ipv4_cidr      = "10.20.0.0/20"
+specific_ipv4_immutable = true
+auto_ipv4_prefix_length = 24
+auto_ipv4_target_cidrs  = ["10.30.0.0/16"]
+auto_ipv4_exclude_cidrs = ["10.30.0.0/24", "10.30.1.0/24"]
+external_ipv6_cidr      = "fd20:10:20::/48"
+overlap_ipv4_cidr       = "10.40.0.0/22"
+overlap_modes           = ["OVERLAP_ROUTE_RANGE"]
+peer_ipv4_cidr          = "10.50.0.0/20"
