@@ -1,0 +1,19 @@
+# Copy to terraform.tfvars before running terraform plan / apply.
+# Safety defaults keep both flags FALSE so a default apply creates zero billable resources.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+
+# Set both to true ONLY when you intentionally want to provision billable lab resources,
+# and run `terraform destroy` immediately after testing.
+enable_network = false
+enable_psc     = false
+enable_dns     = false
+
+allow_psc_global_access  = false
+consumer_subnet_cidr     = "10.10.1.0/24"
+producer_subnet_cidr     = "10.20.1.0/24"
+producer_nat_subnet_cidr = "10.20.250.0/24"
+connection_limit         = 5
+service_dns_zone         = "psc-lab.internal."
+service_fqdn             = "app.psc-lab.internal."
