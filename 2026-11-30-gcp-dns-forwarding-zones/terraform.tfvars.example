@@ -1,0 +1,41 @@
+# Copy to terraform.tfvars and edit only when you are ready to opt in.
+# By default, every enable_* flag is false so zero billable resources are created.
+
+project_id             = "your-gcp-project-id"
+region                 = "us-central1"
+existing_vpc_self_link = "projects/your-gcp-project-id/global/networks/your-existing-vpc"
+
+# Opt-in flags (all default to false)
+enable_forwarding_zone                   = false
+enable_dns_server_policy                 = false
+enable_inbound_forwarding                = false
+enable_outbound_alternative_name_servers = false
+enable_dns_query_logging                 = false
+
+# Documentation-only example addresses (RFC 1918 and RFC 5737)
+forwarding_zone_name = "corp-onprem-forwarding"
+forwarding_dns_name  = "corp.example.internal."
+
+forwarding_target_servers = [
+  {
+    ipv4_address    = "10.250.0.53"
+    forwarding_path = "private"
+  },
+  {
+    ipv4_address    = "192.0.2.53"
+    forwarding_path = "default"
+  }
+]
+
+dns_policy_name = "hybrid-dns-server-policy"
+
+alternative_name_servers = [
+  {
+    ipv4_address    = "172.16.10.53"
+    forwarding_path = "private"
+  },
+  {
+    ipv4_address    = "172.16.10.54"
+    forwarding_path = "private"
+  }
+]
