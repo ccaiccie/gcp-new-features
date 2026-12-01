@@ -1,0 +1,22 @@
+# Copy to terraform.tfvars for a NON-PRODUCTION sandbox project only.
+# All enable_* flags default to false so terraform apply creates ZERO billable resources.
+
+project_id = "sandbox-sd-lab-project"
+location   = "us-east1"
+
+# Flip to true only when you explicitly opt in on a sandbox project:
+enable_apis      = false
+enable_namespace = false
+enable_service   = false
+enable_endpoints = false
+enable_dns_zone  = false
+
+namespace_id = "lab-backend-ns"
+service_id   = "payments"
+
+dns_zone_name   = "sd-lab-zone"
+dns_domain_name = "sd.lab.internal."
+
+# Required only when enable_dns_zone = true (same project as the namespace):
+# vpc_network_self_link = "https://www.googleapis.com/compute/v1/projects/sandbox-sd-lab-project/global/networks/lab-vpc"
+vpc_network_self_link = ""

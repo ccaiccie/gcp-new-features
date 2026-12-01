@@ -73,3 +73,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-30-gcp-proxy-only-subnets](./2026-11-30-gcp-proxy-only-subnets) | Google Cloud Proxy-Only Subnets: Envoy Load Balancers and Safe Lab | |
 | [2026-12-01-gcp-agent-governance-gke](./2026-12-01-gcp-agent-governance-gke) | GKE Agent Governance: Agent Gateway, Policies, Model Armor and Safe Lab | |
 | [2026-12-01-gcp-gke-gateway-api](./2026-12-01-gcp-gke-gateway-api) | GKE Gateway API: GatewayClasses, HTTPRoutes and Safe Lab | |
+| [2026-12-01-gcp-service-directory](./2026-12-01-gcp-service-directory) | Google Cloud Service Directory: Registration, DNS and Safe Lab | |
