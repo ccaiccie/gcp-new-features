@@ -1,0 +1,26 @@
+# Terraform local state and provider cache
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!terraform.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Secrets, keys, and local VM artifacts
+*.pem
+*.key
+*.json
+!*.example.json
+.env
+.env.*
+vm/
+*.vhdx
+*.vmdk
+*.ova

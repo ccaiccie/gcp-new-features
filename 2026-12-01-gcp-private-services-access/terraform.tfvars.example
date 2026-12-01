@@ -1,0 +1,22 @@
+# Copy to terraform.tfvars only in a dedicated NON-PRODUCTION Google Cloud project.
+# WARNING: Do not enable private services access on a production VPC or production
+# Google-managed service from this lab. Allocated ranges and peered managed services
+# can be difficult to unwind (for example, Cloud SQL holds producer resources for up
+# to 4 days after instance deletion).
+
+project_id                    = "your-nonprod-project-id"
+region                        = "us-central1"
+network_name                  = "psa-lab-vpc"
+subnet_cidr                   = "10.40.0.0/24"
+allocated_range_name          = "google-managed-services-psa-lab-vpc"
+allocated_range_address       = "10.240.0.0"
+allocated_range_prefix_length = 16
+dns_peering_suffix            = "lab.internal."
+
+# Safe by default: leave all flags false to verify with zero billable resources.
+enable_service_networking_api = false
+enable_vpc                    = false
+enable_allocated_range        = false
+enable_private_connection     = false
+enable_export_custom_routes   = false
+enable_peered_dns_domain      = false
