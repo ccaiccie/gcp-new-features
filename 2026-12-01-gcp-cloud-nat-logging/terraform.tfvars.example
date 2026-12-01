@@ -1,0 +1,16 @@
+# Copy to terraform.tfvars only in a dedicated non-production lab project.
+# COST AND SAFETY WARNING:
+# - Never attach this lab to a production VPC.
+# - Do not enable ALL (verbose) logging on a busy production NAT gateway.
+# - Every enable_* flag defaults to false so terraform apply creates zero resources.
+
+project_id  = "your-nonprod-lab-project-id"
+region      = "us-central1"
+name_prefix = "natlog-lab"
+
+enable_lab_network        = false
+enable_cloud_nat          = false
+enable_nat_logging        = false
+nat_log_filter            = "ERRORS_ONLY"
+enable_dropped_log_metric = false
+enable_monitoring_alert   = false
