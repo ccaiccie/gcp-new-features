@@ -1,0 +1,32 @@
+# Terraform local state and plugins
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variables & secrets (never commit)
+*.tfvars
+!terraform.tfvars.example
+*.pem
+*.key
+*.crt
+*.p12
+*.json
+
+# VM / disk images (never commit)
+vm/
+*.vhdx
+*.vhd
+*.vmdk
+*.qcow2
+*.iso
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

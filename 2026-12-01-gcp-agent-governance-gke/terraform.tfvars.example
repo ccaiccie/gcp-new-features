@@ -1,0 +1,15 @@
+# Copy to terraform.tfvars only for a dedicated, non-production sandbox project.
+# Never attach this lab to a production GKE cluster.
+# Leaving all enable_* flags false creates ZERO billable resources.
+
+project_id             = "your-sandbox-project-id"
+region                 = "us-central1"
+network_name           = "gke-agent-gov-sandbox-vpc"
+gke_subnet_cidr        = "10.20.0.0/20"
+proxy_only_subnet_cidr = "10.10.0.0/24"
+gke_cluster_name       = "gke-agent-gov-sandbox"
+
+enable_required_apis       = false
+enable_vpc_network         = false
+enable_proxy_only_subnet   = false
+enable_sandbox_gke_cluster = false
