@@ -1,0 +1,24 @@
+# Explicit HealthCheckPolicy targeting a Kubernetes Service.
+# Per official docs, GKE Gateway does not infer health checks from Pod readiness probes,
+# and probes strictly require an HTTP 200 OK response without custom Authorization headers.
+apiVersion: networking.gke.io/v1
+kind: HealthCheckPolicy
+metadata:
+  name: demo-healthcheck
+spec:
+  default:
+    checkIntervalSec: 15
+    timeoutSec: 5
+    healthyThreshold: 1
+    unhealthyThreshold: 2
+    logConfig:
+      enabled: true
+    config:
+      type: HTTP
+      httpHealthCheck:
+        portSpecification: USE_SERVING_PORT
+        requestPath: /healthz
+  targetRef:
+    group: ""
+    kind: Service
+    name: demo-api-service

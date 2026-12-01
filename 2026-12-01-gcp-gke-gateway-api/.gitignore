@@ -1,0 +1,29 @@
+# Terraform local state and cache
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+terraform.tfvars
+*.auto.tfvars
+
+# Credentials and keys
+*.json
+*.pem
+*.key
+*.p12
+.env
+
+# Virtual machines and large disk images
+vm/
+*.vhdx
+*.vhd
+*.vmdk
+*.qcow2
+*.ova
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp

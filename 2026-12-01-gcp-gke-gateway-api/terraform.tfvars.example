@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars for local sandbox testing. Never commit terraform.tfvars.
+# Keep all enable_* flags false for a zero-cost dry run.
+
+project_id = "your-sandbox-project-id"
+region     = "us-central1"
+
+network_name            = "gke-gateway-lab-vpc"
+node_subnet_cidr        = "10.20.0.0/20"
+pods_secondary_cidr     = "10.24.0.0/14"
+services_secondary_cidr = "10.28.0.0/20"
+proxy_only_subnet_cidr  = "10.30.0.0/23"
+cluster_name            = "gke-gateway-lab-cluster"
+
+# Opt-in switches (all false by default):
+enable_network           = false
+enable_proxy_only_subnet = false
+enable_gke_cluster       = false
