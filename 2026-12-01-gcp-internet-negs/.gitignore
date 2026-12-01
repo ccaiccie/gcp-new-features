@@ -1,0 +1,24 @@
+# Terraform local state and plugin caches
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+crash.*.log
+
+# Variable overrides and secrets
+terraform.tfvars
+*.auto.tfvars
+*.pem
+*.key
+*.crt
+*credentials*.json
+
+# VM images and local scratch artifacts
+vm/
+*.vhdx
+*.vmdk
+*.ova
+*.iso
+.DS_Store
+Thumbs.db

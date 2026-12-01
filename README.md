@@ -75,3 +75,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-01-gcp-gke-gateway-api](./2026-12-01-gcp-gke-gateway-api) | GKE Gateway API: GatewayClasses, HTTPRoutes and Safe Lab | |
 | [2026-12-01-gcp-service-directory](./2026-12-01-gcp-service-directory) | Google Cloud Service Directory: Registration, DNS and Safe Lab | |
 | [2026-12-01-gcp-cloud-nat-logging](./2026-12-01-gcp-cloud-nat-logging) | Cloud NAT Logging: Metrics, Log Fields, Filters and Safe Lab | |
+| [2026-12-01-gcp-internet-negs](./2026-12-01-gcp-internet-negs) | Cloud Internet NEGs: External Backends, Limits and Safe Lab | |

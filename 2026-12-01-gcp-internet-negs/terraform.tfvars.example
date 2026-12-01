@@ -1,0 +1,18 @@
+# Copy to terraform.tfvars for sandbox testing only.
+# Never point this lab at a production load balancer or production backend.
+
+project_id            = "example-sandbox-project-id"
+region                = "us-central1"
+name_prefix           = "lab-inet-neg"
+external_backend_fqdn = "example.com"
+external_backend_port = 443
+backend_protocol      = "HTTPS"
+load_balancing_scheme = "EXTERNAL"
+custom_host_header    = "example.com"
+
+# Safe-by-default flags: all default to false so zero billable resources are created.
+enable_global_internet_neg   = false
+enable_global_lb_frontend    = false
+enable_cdn                   = false
+enable_custom_request_header = false
+enable_regional_internet_neg = false
