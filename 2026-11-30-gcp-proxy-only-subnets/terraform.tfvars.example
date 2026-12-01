@@ -1,0 +1,20 @@
+# Copy to terraform.tfvars only when you are ready to opt in.
+# All enable_* flags default to false so terraform apply creates zero resources by default.
+
+project_id   = "replace-with-your-project-id"
+region       = "us-central1"
+network_name = "proxy-subnet-lab-vpc"
+
+# Opt-in flags (all default to false):
+enable_vpc                          = false
+enable_ula_internal_ipv6            = false
+enable_regional_proxy_subnet        = false
+enable_backup_regional_proxy_subnet = false
+enable_global_proxy_subnet          = false
+enable_backend_firewall_rule        = false
+
+# Optional CIDR and stack customization:
+regional_proxy_cidr     = "10.129.0.0/23"
+backup_regional_proxy_cidr = "10.130.0.0/22"
+global_proxy_cidr       = "10.131.0.0/23"
+proxy_subnet_stack_type = "IPV4_ONLY" # Use "IPV4_IPV6" only with enable_ula_internal_ipv6 = true

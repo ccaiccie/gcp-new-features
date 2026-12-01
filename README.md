@@ -70,3 +70,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-30-gcp-hybrid-subnets](./2026-11-30-gcp-hybrid-subnets) | Google Cloud Hybrid Subnets: On-Prem Ranges in VPC and Safe Lab | [YouTube](https://youtu.be/mKdbKo1n8aY) |
 | [2026-11-30-gcp-alias-ip-ranges](./2026-11-30-gcp-alias-ip-ranges) | Google Cloud Alias IP Ranges: Secondary Addresses and Safe Lab | [YouTube](https://youtu.be/S5-kGL31g_Y) |
 | [2026-11-30-gcp-dns-forwarding-zones](./2026-11-30-gcp-dns-forwarding-zones) | Google Cloud DNS Forwarding Zones: On-Prem Name Servers and Safe Lab | [YouTube](https://youtu.be/-4RApKrUnMA) |
+| [2026-11-30-gcp-proxy-only-subnets](./2026-11-30-gcp-proxy-only-subnets) | Google Cloud Proxy-Only Subnets: Envoy Load Balancers and Safe Lab | |
