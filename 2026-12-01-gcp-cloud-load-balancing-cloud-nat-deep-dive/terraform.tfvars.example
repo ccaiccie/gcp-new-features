@@ -1,0 +1,16 @@
+# Copy this file to terraform.tfvars and fill in your real project_id only if you intend to deploy.
+# Keep both feature flags false for a zero-cost dry-run plan/apply.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+
+# Safe-by-default guards (false = 0 billable resources created)
+enable_load_balancer = false
+enable_cloud_nat     = false
+
+# Optional Cloud NAT tuning (used only when enable_cloud_nat = true)
+nat_manual_ip_count            = 1
+enable_dynamic_port_allocation = true
+nat_min_ports_per_vm           = 64
+nat_max_ports_per_vm           = 1024
+nat_log_filter                 = "ALL"
