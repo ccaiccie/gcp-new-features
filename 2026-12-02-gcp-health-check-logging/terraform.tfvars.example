@@ -1,0 +1,21 @@
+# Copy this file to terraform.tfvars only when you are ready to test in a non-production sandbox project.
+# Never point this lab at a production load balancer or modify production health checks.
+
+project_id  = "your-nonprod-sandbox-project"
+region      = "us-central1"
+name_prefix = "lab-hc-log"
+
+# Safe-by-default: all opt-in flags stay false until you explicitly enable them.
+enable_global_health_check   = false
+enable_regional_health_check = false
+enable_health_check_logging  = false
+
+# Optional timing overrides (official defaults: interval=5, timeout=5, healthy=2, unhealthy=2)
+check_interval_sec  = 5
+timeout_sec         = 5
+healthy_threshold   = 2
+unhealthy_threshold = 2
+
+http_port         = 80
+http_request_path = "/healthz"
+tcp_port          = 8080
