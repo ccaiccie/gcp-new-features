@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and set your own project_id before opting in.
+# Keep all enable_* flags false for a zero-resource dry run.
+
+project_id  = "example-gcp-project-id"
+region      = "us-central1"
+name_prefix = "ssl-policy-lab"
+
+enable_global_restricted_policy = false
+enable_global_tls13_policy      = false
+enable_global_fips_policy       = false
+enable_regional_modern_policy   = false
+enable_global_custom_policy     = false

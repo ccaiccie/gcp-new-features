@@ -1,0 +1,28 @@
+# Terraform state and working files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfvars
+*.auto.tfvars
+
+# Secrets and credentials
+*.json
+*.pem
+*.key
+*.p12
+.env
+
+# Virtual machine artifacts
+vm/
+*.vhdx
+*.vhd
+*.vmdk
+*.ova
+*.iso
