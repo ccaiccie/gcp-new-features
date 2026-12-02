@@ -81,3 +81,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-01-gcp-cloud-dns-dnssec](./2026-12-01-gcp-cloud-dns-dnssec) | Cloud DNS DNSSEC: Keys, Signing and Safe Lab | |
 | [2026-12-01-gcp-interconnect-vlan-attachments](./2026-12-01-gcp-interconnect-vlan-attachments) | Cloud Interconnect VLAN Attachments: Dedicated Links and Safe Lab | |
 | [2026-12-01-gcp-network-service-tiers](./2026-12-01-gcp-network-service-tiers) | Cloud Network Service Tiers: Premium, Standard and Safe Lab | |
+| [2026-12-02-gcp-zonal-negs](./2026-12-02-gcp-zonal-negs) | Cloud Zonal NEGs: GCE Endpoints, Limits and Safe Lab | |

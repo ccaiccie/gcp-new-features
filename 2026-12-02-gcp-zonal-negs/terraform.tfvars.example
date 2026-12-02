@@ -1,0 +1,15 @@
+# Copy to terraform.tfvars and set your non-production lab project ID.
+# All enable_* flags default to false so terraform apply creates zero billable resources
+# until you explicitly opt in.
+
+project_id  = "your-nonprod-lab-project-id"
+region      = "us-central1"
+zone        = "us-central1-a"
+name_prefix = "lab-zonal-neg"
+subnet_cidr = "10.200.10.0/24"
+default_port = 8080
+
+enable_network            = false
+enable_gce_vm_ip_port_neg = false
+enable_gce_vm_ip_neg      = false
+enable_sample_endpoints   = false
