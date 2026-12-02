@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars only if you intentionally want to opt in.
+# Keep all enable_* flags set to false for a zero-cost, safe-by-default plan/apply.
+
+project_id           = "your-gcp-project-id"
+region               = "us-central1"
+zone                 = "us-central1-b"
+network_profile_type = "vpc-falcon" # Options: vpc-falcon, vpc-roce, vpc-roce-metal
+rdma_mtu             = 8896
+
+# Safe-by-default opt-in switches (leave false to deploy zero resources)
+enable_regular_vpc          = false
+enable_profiled_vpc         = false
+enable_roce_firewall_policy = false

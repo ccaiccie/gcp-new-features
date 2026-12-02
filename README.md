@@ -83,3 +83,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-01-gcp-network-service-tiers](./2026-12-01-gcp-network-service-tiers) | Cloud Network Service Tiers: Premium, Standard and Safe Lab | |
 | [2026-12-02-gcp-zonal-negs](./2026-12-02-gcp-zonal-negs) | Cloud Zonal NEGs: GCE Endpoints, Limits and Safe Lab | |
 | [2026-12-02-gcp-health-check-logging](./2026-12-02-gcp-health-check-logging) | Cloud Health Check Logging: Fields, Filters and Safe Lab | |
+| [2026-12-02-gcp-vpc-network-profiles](./2026-12-02-gcp-vpc-network-profiles) | Cloud VPC Network Profiles: RDMA, Limits and Safe Lab | |
