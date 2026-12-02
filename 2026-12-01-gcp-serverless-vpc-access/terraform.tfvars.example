@@ -1,0 +1,23 @@
+# Copy this file to terraform.tfvars only if you intend to test in an isolated
+# non-production Google Cloud sandbox project.
+#
+# COST AND SAFETY WARNING:
+# Do NOT create a Serverless VPC Access connector or attach one to a production
+# serverless service from this lab. Connectors incur ongoing Compute Engine VM
+# charges and do not scale in automatically after scaling out.
+
+project_id     = "your-nonprod-sandbox-project"
+region         = "us-central1"
+network_name   = "svpc-lab-vpc"
+subnet_name    = "svpc-lab-conn-sub"
+subnet_cidr    = "10.8.0.0/28"
+connector_name = "svpc-lab-conn"
+machine_type   = "e2-micro"
+min_instances  = 2
+max_instances  = 3
+
+# All flags default to false so terraform apply creates ZERO billable resources.
+enable_apis                 = false
+enable_network              = false
+enable_connector            = false
+enable_restrictive_firewall = false
