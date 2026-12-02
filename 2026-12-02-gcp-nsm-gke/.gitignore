@@ -1,0 +1,22 @@
+# Terraform state and local files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+terraform.tfvars
+*.auto.tfvars
+
+# Credentials and keys
+*.json
+*.pem
+*.key
+.env
+
+# VM artifacts and OS noise
+vm/
+*.vhdx
+*.vmdk
+.DS_Store
+Thumbs.db

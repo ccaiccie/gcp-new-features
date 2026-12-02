@@ -85,3 +85,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-02-gcp-health-check-logging](./2026-12-02-gcp-health-check-logging) | Cloud Health Check Logging: Fields, Filters and Safe Lab | |
 | [2026-12-02-gcp-vpc-network-profiles](./2026-12-02-gcp-vpc-network-profiles) | Cloud VPC Network Profiles: RDMA, Limits and Safe Lab | |
 | [2026-12-02-gcp-ssl-policies](./2026-12-02-gcp-ssl-policies) | Google Cloud SSL Policies: Profiles, TLS and Safe Lab | |
+

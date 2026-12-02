@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars and set your own project_id.
+# All enable_* flags stay false by default so terraform apply creates ZERO billable resources.
+# Only change an enable_* flag to true if you explicitly accept the Google Cloud charges.
+
+project_id   = "your-gcp-project-id"
+region       = "us-central1"
+cluster_name = "nsm-ambient-lab"
+
+enable_apis              = false
+enable_network           = false
+enable_flow_logs         = false
+enable_gke_cluster       = false
+enable_connectivity_test = false
