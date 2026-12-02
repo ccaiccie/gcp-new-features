@@ -1,0 +1,35 @@
+project_id  = "your-gcp-project-id"
+region      = "us-central1"
+zone        = "us-central1-a"
+name_prefix = "ngfw-tiers-lab"
+
+# Safe by default: all enable_* flags are false. A default terraform apply
+# creates no billable VM, Cloud NAT, or Enterprise firewall endpoint.
+# It still creates the isolated VPC, subnet, Secure Tags, address group, and
+# global/regional firewall policies so you can inspect the rule structure.
+#
+# When you are ready to run the live Essentials + Standard demo, set:
+#   enable_apis      = true
+#   enable_cloud_nat = true
+#   enable_lab_vm    = true
+# Cost warning: the VM and Cloud NAT have Compute Engine charges. Cloud NGFW
+# Standard bills only for north-south traffic evaluated by Standard-tier rules
+# (FQDN, geolocation, and Threat Intelligence), per the official pricing page
+# (https://cloud.google.com/firewall/pricing). Destroy the lab when finished.
+enable_apis      = false
+enable_cloud_nat = false
+enable_lab_vm    = false
+
+allowed_egress_fqdns       = ["example.com", "www.example.com"]
+denied_egress_region_codes = ["CU", "IR"]
+trusted_egress_cidrs       = ["192.0.2.10/32", "198.51.100.0/24"]
+
+# Optional Cloud NGFW Enterprise Layer 7 IPS. Keep false unless you are ready
+# to pay the official hourly firewall-endpoint charge plus per-GiB inspection
+# (north-south and east-west). When you want the live Enterprise IPS demo, set:
+#   enable_enterprise_ips = true
+#   org_id                = "your-numeric-org-id"
+# Leave billing_project_id empty to bill the endpoint to project_id.
+enable_enterprise_ips = false
+org_id                = ""
+billing_project_id    = ""
