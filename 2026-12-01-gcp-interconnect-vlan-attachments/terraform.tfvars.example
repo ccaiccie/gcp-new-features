@@ -1,0 +1,33 @@
+# Copy this file to terraform.tfvars and edit only in a non-production lab project.
+# All enable_* flags default to false so `terraform apply` creates zero resources.
+
+project_id = "example-lab-project-id"
+region     = "us-central1"
+
+# Step 1: Opt-in flags (keep false for dry-run / zero-cost validation)
+enable_vpc_and_router  = false
+enable_vlan_attachment = false
+enable_bgp_session     = false
+
+# Step 2: VPC and Cloud Router settings
+vpc_name         = "interconnect-lab-vpc"
+vpc_routing_mode = "GLOBAL"
+vpc_mtu          = 1460
+router_name      = "interconnect-lab-router"
+cloud_router_asn = 65001
+
+# Step 3: Non-production Dedicated Interconnect self-link (required only if enable_vlan_attachment = true)
+# Example format:
+# interconnect_self_link = "https://www.googleapis.com/compute/v1/projects/example-lab-project-id/global/interconnects/lab-interconnect-1"
+interconnect_self_link = ""
+
+# Step 4: VLAN attachment values
+attachment_name       = "lab-dedicated-vlan-att-1"
+attachment_bandwidth  = "BPS_10G"
+attachment_stack_type = "IPV4_ONLY"
+vlan_tag8021q         = null
+candidate_subnets     = ["169.254.100.0/29"]
+
+# Step 5: On-premises BGP peer settings
+peer_asn                  = 65002
+advertised_route_priority = 100
