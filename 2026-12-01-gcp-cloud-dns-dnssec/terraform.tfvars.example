@@ -1,0 +1,30 @@
+# Copy to terraform.tfvars only when you are ready to test in a non-production GCP sandbox.
+# Never enable DNSSEC on a production Cloud DNS zone from this lab,
+# and never change production registrar DS records from this lab.
+
+project_id = "your-gcp-sandbox-project-id"
+
+# All enable_* flags default to false (zero billable resources created).
+enable_public_zone              = false
+enable_dnssec                   = false
+enable_custom_key_specs         = false
+enable_sample_records           = false
+enable_delegated_subdomain_zone = false
+
+zone_name           = "dnssec-lab-zone"
+dns_name            = "dnssec-lab.example.com."
+subdomain_zone_name = "dnssec-lab-sub-zone"
+subdomain_dns_name  = "sub.dnssec-lab.example.com."
+
+# Official Cloud DNS options:
+# dnssec_state: "on", "off", or "transfer"
+# non_existence: "nsec3" (default) or "nsec"
+dnssec_state  = "on"
+non_existence = "nsec3"
+
+# Optional custom key specs (used only when enable_dnssec = true and enable_custom_key_specs = true)
+ksk_algorithm     = "ecdsap256sha256"
+ksk_key_length    = 256
+zsk_algorithm     = "ecdsap256sha256"
+zsk_key_length    = 256
+sample_record_ttl = 3600
