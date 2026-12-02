@@ -1,0 +1,26 @@
+# Terraform state and local plugin cache
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!terraform.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Credentials and local environment files
+*.json
+*.key
+*.pem
+.env
+.env.*
+
+# VM images and OS clutter
+vm/
+*.vhdx
+*.vmdk
+.DS_Store
+Thumbs.db

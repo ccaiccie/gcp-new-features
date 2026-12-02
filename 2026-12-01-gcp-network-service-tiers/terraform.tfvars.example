@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars and fill in your non-production sandbox project ID.
+# Keep all enable_* flags false until you are ready to opt in to billable resources.
+
+project_id = "your-sandbox-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+name_prefix = "nst-lab"
+
+# Never toggle project default network tier on a production project.
+project_default_network_tier = "PREMIUM"
+enable_project_default_tier  = false
+
+# Opt-in flags (all default to false):
+enable_standard_static_ip         = false
+enable_premium_static_ip          = false
+enable_standard_instance_template = false
+enable_standard_forwarding_rule   = false

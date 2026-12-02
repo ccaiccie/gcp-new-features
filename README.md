@@ -80,3 +80,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | 2026-12-01-gcp-serverless-vpc-access | Serverless VPC Access connectors, dedicated /28 subnets, egress, and a safe-by-default Terraform plus gcloud lab |
 | [2026-12-01-gcp-cloud-dns-dnssec](./2026-12-01-gcp-cloud-dns-dnssec) | Cloud DNS DNSSEC: Keys, Signing and Safe Lab | |
 | [2026-12-01-gcp-interconnect-vlan-attachments](./2026-12-01-gcp-interconnect-vlan-attachments) | Cloud Interconnect VLAN Attachments: Dedicated Links and Safe Lab | |
+| [2026-12-01-gcp-network-service-tiers](./2026-12-01-gcp-network-service-tiers) | Cloud Network Service Tiers: Premium, Standard and Safe Lab | |
