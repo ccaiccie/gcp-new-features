@@ -1,0 +1,21 @@
+# Safe-by-default example variables for Google Cloud Media CDN lab.
+# Copy to terraform.tfvars only if you intend to customize values.
+# Keep all enable_* flags set to false to guarantee zero billable resources.
+
+project_id = "example-media-cdn-project"
+
+enable_required_apis   = false
+enable_origin          = false
+enable_failover_origin = false
+enable_keyset          = false
+enable_service         = false
+
+origin_name             = "lab-media-origin"
+origin_address          = "gs://example-media-cdn-bucket/"
+failover_origin_name    = "lab-media-failover-origin"
+failover_origin_address = "origin-backup.example.com"
+
+service_name      = "lab-media-service"
+service_hostnames = ["media.example.com"]
+keyset_name       = "lab-media-keyset"
+log_sample_rate   = 1.0
