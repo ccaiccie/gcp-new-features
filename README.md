@@ -87,3 +87,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-02-gcp-ssl-policies](./2026-12-02-gcp-ssl-policies) | Google Cloud SSL Policies: Profiles, TLS and Safe Lab | |
 | [2026-12-03-gcp-ha-controllers](./2026-12-03-gcp-ha-controllers) | Compute Engine HA Controllers: Single-VM Failover & Safe Lab | |
 | [2026-12-03-gcp-cloud-nat-rules](./2026-12-03-gcp-cloud-nat-rules) | Cloud NAT Rules: Source, Destination, and Safe Lab | |
+| [2026-12-03-gcp-policy-based-routes](./2026-12-03-gcp-policy-based-routes) | GCP Policy-Based Routes: Filters, Priority, and Safe Lab | |

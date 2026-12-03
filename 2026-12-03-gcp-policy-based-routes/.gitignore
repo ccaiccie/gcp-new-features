@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets & keys
+*.json
+*.pem
+*.key
+.env
+
+# VMs & OS files
+vm/
+*.vhdx
+*.vhd
+.DS_Store
+Thumbs.db

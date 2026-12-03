@@ -1,0 +1,25 @@
+# Copy to terraform.tfvars before running terraform plan / apply.
+# All enable_* flags default to false so terraform apply creates ZERO resources
+# unless you explicitly opt in.
+
+project_id   = "example-gcp-project-id"
+region       = "us-central1"
+network_name = "pbr-demo-vpc"
+
+# Safety switches (all false by default)
+enable_vpc                = false
+enable_ilb_placeholder_ip = false
+enable_pbr_ilb_redirect   = false
+enable_pbr_skip_bypass    = false
+
+# Classification criteria and next-hop parameters
+workload_subnet_cidr     = "10.20.1.0/24"
+appliance_subnet_cidr    = "10.20.2.0/24"
+ilb_next_hop_ip          = "10.20.2.10"
+source_range             = "10.20.1.0/24"
+destination_range        = "198.51.100.0/24"
+bypass_destination_range = "199.36.153.8/30"
+ip_protocol              = "TCP"
+target_tags              = ["app-tier"]
+redirect_priority        = 1000
+bypass_priority          = 500
