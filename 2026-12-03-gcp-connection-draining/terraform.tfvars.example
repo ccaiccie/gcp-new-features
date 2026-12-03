@@ -1,0 +1,25 @@
+# Copy this file to terraform.tfvars and set your own project_id.
+# All enable_* flags default to false so terraform plan/apply creates
+# zero billable resources until you explicitly opt in.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+name_prefix  = "cd-lab"
+subnet_cidr  = "10.240.10.0/24"
+machine_type = "e2-micro"
+
+# Opt-in switches (leave false for zero-cost dry run):
+enable_network             = false
+enable_instance_group      = false
+enable_backend_service     = false
+enable_connection_draining = false
+
+# Official range: 0 to 3600 seconds inclusive (0 disables draining).
+connection_draining_timeout_sec = 300
+
+# Supported schemes for this regional backend service example:
+# INTERNAL_MANAGED, EXTERNAL_MANAGED, or INTERNAL
+load_balancing_scheme    = "INTERNAL_MANAGED"
+backend_service_protocol = "HTTP"
