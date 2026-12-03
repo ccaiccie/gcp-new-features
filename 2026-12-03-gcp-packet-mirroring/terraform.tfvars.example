@@ -1,0 +1,20 @@
+# Copy to terraform.tfvars only if you intentionally want to opt in to creating
+# billable GCP resources in your own sandbox project.
+# By default, all enable_* flags are false so terraform apply creates zero resources.
+
+project_id = "example-packet-mirroring-lab"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+mirrored_subnet_cidr  = "192.0.2.0/24"
+collector_subnet_cidr = "198.51.100.0/24"
+filter_cidr_ranges    = ["192.0.2.0/24"]
+filter_ip_protocols   = ["tcp", "icmp"]
+filter_direction      = "BOTH"
+mirrored_tags         = ["mirrored-workload"]
+
+# Safe-by-default flags (all false -> zero billable resources)
+enable_network                 = false
+enable_firewall_rules          = false
+enable_collector_ilb           = false
+enable_packet_mirroring_policy = false

@@ -1,0 +1,14 @@
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars.json
+*.pem
+*.key
+*credentials*.json
+vm/
+*.vhdx
+*.vmdk
+*.ova
+crash.log
