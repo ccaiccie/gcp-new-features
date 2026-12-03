@@ -1,0 +1,19 @@
+# Copy to terraform.tfvars and set your sandbox Google Cloud project ID.
+# Keep both enable_* flags false for a zero-cost dry-run plan/apply walkthrough.
+
+project_id = "your-gcp-sandbox-project-id"
+region     = "us-central1"
+
+# Safe-by-default flags (default = false -> zero billable resources)
+enable_hub       = false
+enable_vpc_spoke = false
+
+# Hub and VPC spoke skeleton settings (used only when flags above are true)
+hub_name        = "ncc-lab-hub"
+preset_topology = "MESH"
+vpc_name        = "ncc-lab-workload-vpc"
+vpc_spoke_name  = "ncc-lab-vpc-spoke"
+
+# Optional export filters (up to 16 ranges per VPC spoke)
+# include_export_ranges = ["10.20.0.0/16"]
+# exclude_export_ranges = ["10.20.250.0/24"]
