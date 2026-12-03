@@ -1,0 +1,25 @@
+# Copy to terraform.tfvars only if you intentionally want to opt in to creating
+# billable Google Cloud resources in your own sandbox project.
+#
+# By default, ALL enable_* flags are false so terraform plan/apply creates zero resources.
+
+project_id             = "your-gcp-project-id"
+primary_region         = "us-central1"
+secondary_region       = "europe-west1"
+name_prefix            = "sneg-lab"
+cloud_run_service_name = "demo-web-service"
+domain_name            = "app.example.com"
+
+# Optional URL mask mode (set use_url_mask = true to map example.com/<service>)
+use_url_mask = false
+url_mask     = "app.example.com/<service>"
+
+# Safe-by-default opt-in switches (leave false for zero-cost validation)
+enable_static_ip            = false
+enable_serverless_neg       = false
+enable_multi_region         = false
+enable_backend_service      = false
+enable_cdn                  = false
+enable_outlier_detection    = false
+enable_ssl_certificate      = false
+enable_url_map_and_frontend = false
