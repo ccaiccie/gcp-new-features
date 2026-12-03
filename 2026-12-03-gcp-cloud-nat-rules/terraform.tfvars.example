@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and adjust only if you intentionally want to deploy billable resources.
+project_id       = "example-nat-rules-lab"
+region           = "us-central1"
+name_prefix      = "nat-rules-lab"
+subnet_cidr      = "10.10.1.0/24"
+min_ports_per_vm = 1024
+
+# Safe defaults (zero billable resources created):
+enable_vpc               = false
+enable_nat_gateway       = false
+enable_destination_rules = false
+enable_source_rules      = false
