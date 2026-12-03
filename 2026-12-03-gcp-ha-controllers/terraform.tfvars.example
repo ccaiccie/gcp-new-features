@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars only if you intend to test in your own sandbox project.
+# All enable_* flags default to false so terraform apply creates ZERO billable resources.
+
+project_id     = "your-zonal-dns-project-id"
+region         = "us-central1"
+primary_zone   = "us-central1-a"
+secondary_zone = "us-central1-b"
+name_prefix    = "hac-lab"
+
+# Replace with an RFC 1918 subnet range inside your sandbox VPC if you opt in.
+subnet_cidr    = "198.51.100.0/24"
+machine_type   = "e2-small"
+
+# Keep all flags false for dry-run / zero-cost validation.
+enable_network       = false
+enable_instance      = false
+enable_ha_controller = false
