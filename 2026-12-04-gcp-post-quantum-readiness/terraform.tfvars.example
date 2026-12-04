@@ -1,0 +1,21 @@
+# Copy to terraform.tfvars and set only the modules you want to test.
+# All enable_* flags default to false so terraform apply creates zero billable resources.
+
+project_id        = "your-gcp-project-id"
+region            = "us-central1"
+name_prefix       = "pqc-lab"
+org_policy_parent = "projects/your-gcp-project-id"
+lb_domain         = "pqc-demo.example.com"
+
+# Opt-in flags (all false by default)
+enable_kms_pqc_sign        = false
+enable_kem_key             = false
+enable_quantum_safe_import = false # Preview feature in Cloud KMS (SOFTWARE protection level)
+enable_ssl_policy          = false
+enable_org_policy          = false
+enable_load_balancer       = false
+
+# Official Cloud KMS PQC algorithms
+pqc_sign_algorithm         = "PQ_SIGN_ML_DSA_65"
+kem_algorithm              = "KEM_XWING"
+quantum_safe_import_method = "HPKE_KEM_XWING_HKDF_SHA256_AES_256_GCM"
