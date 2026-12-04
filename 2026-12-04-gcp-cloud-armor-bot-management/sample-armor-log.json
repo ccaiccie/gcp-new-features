@@ -1,0 +1,34 @@
+{
+  "_comment": "Fictional, redacted sample Cloud Armor request log entry for educational demonstration only.",
+  "timestamp": "2026-12-04T18:15:42.104912Z",
+  "resource": {
+    "type": "http_load_balancer",
+    "labels": {
+      "project_id": "example-bot-lab-project",
+      "backend_service_name": "example-existing-backend-service",
+      "forwarding_rule_name": "example-https-forwarding-rule",
+      "url_map_name": "example-url-map",
+      "zone": "global"
+    }
+  },
+  "httpRequest": {
+    "requestMethod": "POST",
+    "requestUrl": "https://app.example.com/login.html",
+    "status": 302,
+    "remoteIp": "198.51.100.42",
+    "userAgent": "ExampleBrowser/1.0"
+  },
+  "jsonPayload": {
+    "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+    "statusDetails": "redirected_by_security_policy",
+    "enforcedSecurityPolicy": {
+      "name": "bot-mgmt-demo-policy",
+      "priority": 1200,
+      "configuredAction": "GOOGLE_RECAPTCHA",
+      "outcome": "REDIRECT",
+      "recaptchaActionToken": {
+        "score": 0.4
+      }
+    }
+  }
+}

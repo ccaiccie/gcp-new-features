@@ -94,3 +94,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-03-gcp-backend-buckets](./2026-12-03-gcp-backend-buckets) | GCP Backend Buckets: Cloud Storage Frontends and Safe Lab | |
 | [2026-12-04-gcp-cloud-armor-network-ddos](./2026-12-04-gcp-cloud-armor-network-ddos) | Cloud Armor Network DDoS Protection and Edge Policies: Safe Lab | |
 | [2026-12-04-gcp-interconnect-macsec](./2026-12-04-gcp-interconnect-macsec) | Cloud Interconnect MACsec: Layer 2 Encryption, Keys, and Safe Lab | |
+| [2026-12-04-gcp-cloud-armor-bot-management](./2026-12-04-gcp-cloud-armor-bot-management) | Cloud Armor Bot Management: reCAPTCHA Challenges, Tokens and Safe Lab | |

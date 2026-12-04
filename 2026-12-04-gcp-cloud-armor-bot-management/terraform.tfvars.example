@@ -1,0 +1,20 @@
+# Copy to terraform.tfvars only if you want to opt in to creating resources
+# in your own non-production Google Cloud project.
+# All enable_* flags default to false so terraform apply creates zero billable resources.
+
+project_id                    = "example-bot-lab-project"
+region                        = "us-central1"
+policy_name                   = "bot-mgmt-demo-policy"
+allowed_domains               = ["app.example.com"]
+protected_path                = "/login.html"
+external_redirect_target      = "https://www.example.com/maintenance"
+existing_backend_service_name = "example-existing-backend-service"
+
+enable_project_services   = false
+enable_recaptcha_keys     = false
+enable_security_policy    = false
+enable_challenge_rule     = false
+enable_token_rules        = false
+enable_rate_limit_rule    = false
+enable_decorate_rule      = false
+enable_backend_attachment = false
