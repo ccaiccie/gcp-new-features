@@ -1,0 +1,27 @@
+# Copy this file to terraform.tfvars and set your own project_id before opting in.
+# All enable_* flags default to false so terraform apply creates zero billable resources.
+#
+# COST WARNING:
+# Cloud Armor Enterprise is a paid subscription (Paygo or Annual).
+# This lab NEVER enrolls a project in Cloud Armor Enterprise.
+# Verify current pricing at https://cloud.google.com/armor/pricing before opting in.
+
+project_id = "example-cloud-armor-lab"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+enable_project_services     = false
+enable_network_edge_policy  = false
+enable_network_edge_service = false
+enable_custom_rules_policy  = false
+enable_vm_attachment        = false
+
+# Safe default: observe mitigation telemetry before enforcing drops
+ddos_protection_mode = "ADVANCED_PREVIEW"
+custom_rule_preview  = true
+
+# RFC 5737 documentation CIDRs — replace with your own trusted ranges if you opt in
+allowed_source_cidrs = [
+  "198.51.100.0/24",
+  "203.0.113.0/24",
+]

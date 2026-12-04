@@ -92,3 +92,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-03-gcp-connection-draining](./2026-12-03-gcp-connection-draining) | GCP Connection Draining: Timeouts, Backends, and Safe Lab | |
 | [2026-12-04-gcp-post-quantum-readiness](./2026-12-04-gcp-post-quantum-readiness) | GCP Post-Quantum Readiness: CBOM, Cloud KMS, and Safe Lab | |
 | [2026-12-03-gcp-backend-buckets](./2026-12-03-gcp-backend-buckets) | GCP Backend Buckets: Cloud Storage Frontends and Safe Lab | |
+| [2026-12-04-gcp-cloud-armor-network-ddos](./2026-12-04-gcp-cloud-armor-network-ddos) | Cloud Armor Network DDoS Protection and Edge Policies: Safe Lab | |

@@ -1,0 +1,23 @@
+# Terraform state and local artifacts
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfvars
+*.auto.tfvars
+
+# Local credentials, keys, and VM images
+*.json
+*.pem
+*.key
+vm/
+*.vhdx
+*.vmdk
+*.ova
+.env
