@@ -91,3 +91,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-03-gcp-packet-mirroring](./2026-12-03-gcp-packet-mirroring) | GCP Packet Mirroring: Policies, Collectors, and Safe Lab | |
 | [2026-12-03-gcp-connection-draining](./2026-12-03-gcp-connection-draining) | GCP Connection Draining: Timeouts, Backends, and Safe Lab | |
 | [2026-12-04-gcp-post-quantum-readiness](./2026-12-04-gcp-post-quantum-readiness) | GCP Post-Quantum Readiness: CBOM, Cloud KMS, and Safe Lab | |
+| [2026-12-03-gcp-backend-buckets](./2026-12-03-gcp-backend-buckets) | GCP Backend Buckets: Cloud Storage Frontends and Safe Lab | |

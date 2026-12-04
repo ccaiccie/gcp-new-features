@@ -1,0 +1,28 @@
+# Copy to terraform.tfvars and set your own project ID before opting in.
+# All enable_* flags default to false so `terraform apply` creates ZERO billable resources.
+
+project_id           = "your-gcp-project-id"
+primary_region       = "europe-north1"
+prefix_bucket_region = "us-east1"
+name_prefix          = "bb-lab"
+
+# Official load balancing scheme options for global external frontend:
+#   "EXTERNAL_MANAGED" (Global external Application Load Balancer)
+#   "EXTERNAL"         (Classic Application Load Balancer)
+load_balancing_scheme = "EXTERNAL_MANAGED"
+
+# Cloud CDN options (applied only when enable_cloud_cdn = true):
+#   "CACHE_ALL_STATIC", "FORCE_CACHE_ALL", or "USE_ORIGIN_HEADERS"
+cdn_cache_mode          = "CACHE_ALL_STATIC"
+cdn_default_ttl_seconds = 3600
+cdn_client_ttl_seconds  = 3600
+cdn_max_ttl_seconds     = 86400
+
+# Opt-in flags (all false by default for safety and zero cost):
+enable_project_services   = false
+enable_bucket             = false
+enable_public_bucket_read = false
+enable_backend_bucket     = false
+enable_cloud_cdn          = false
+enable_url_map            = false
+enable_load_balancer      = false
