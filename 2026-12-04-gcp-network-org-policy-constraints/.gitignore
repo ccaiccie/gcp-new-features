@@ -1,0 +1,23 @@
+# Local Terraform directories and state
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Variable files that may contain environment-specific values
+terraform.tfvars
+*.auto.tfvars
+
+# Plan files and credentials
+*.tfplan
+*.json
+!sample-*.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+vm/
+*.vhdx

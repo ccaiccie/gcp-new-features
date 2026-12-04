@@ -1,0 +1,27 @@
+# Copy to terraform.tfvars only when testing in a dedicated sandbox project/folder.
+# Never target a production organization with this learning lab.
+
+project_id      = "example-lab-project-001"
+policy_parent   = "projects/example-lab-project-001"
+organization_id = "000000000000"
+
+# All enable_* flags default to false so terraform apply creates zero resources.
+enable_external_ip_constraint          = false
+enable_vpc_peering_constraint          = false
+enable_cloud_nat_constraint            = false
+enable_load_balancer_type_constraint   = false
+enable_skip_default_network_constraint = false
+enable_dry_run                         = false
+enable_custom_constraint               = false
+
+# Optional allowlist overrides when a list constraint is enabled:
+allowed_external_ip_vms = []
+allowed_vpc_peering_targets = [
+  "under:projects/example-lab-project-001"
+]
+allowed_cloud_nat_subnets = [
+  "under:projects/example-lab-project-001"
+]
+allowed_load_balancer_types = [
+  "in:INTERNAL"
+]

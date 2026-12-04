@@ -95,3 +95,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-04-gcp-cloud-armor-network-ddos](./2026-12-04-gcp-cloud-armor-network-ddos) | Cloud Armor Network DDoS Protection and Edge Policies: Safe Lab | |
 | [2026-12-04-gcp-interconnect-macsec](./2026-12-04-gcp-interconnect-macsec) | Cloud Interconnect MACsec: Layer 2 Encryption, Keys, and Safe Lab | |
 | [2026-12-04-gcp-cloud-armor-bot-management](./2026-12-04-gcp-cloud-armor-bot-management) | Cloud Armor Bot Management: reCAPTCHA Challenges, Tokens and Safe Lab | |
+| [2026-12-04-gcp-network-org-policy-constraints](./2026-12-04-gcp-network-org-policy-constraints) | GCP Organization Policy for Networking: Network Constraints, Dry Run and Safe Lab | |
