@@ -1,0 +1,30 @@
+# Terraform state and local artifacts
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+terraform.tfvars
+*.auto.tfvars
+
+# Never commit MACsec keys, CAK/CKN material, or get-config output
+*macsec*config*
+*get-config*
+*cak*
+*ckn*
+*psk*
+*.key
+*.pem
+*.secret
+*.json
+!terraform.tfvars.example
+
+# VM / disk images / OS files
+vm/
+*.vhdx
+*.vmdk
+*.qcow2
+.DS_Store
+Thumbs.db

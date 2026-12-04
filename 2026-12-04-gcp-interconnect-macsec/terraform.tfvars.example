@@ -1,0 +1,27 @@
+# Copy to terraform.tfvars only if you intend to opt in with an existing GCP project.
+# All enable_* flags default to false so nothing billable is created by accident.
+
+project_id = "example-macsec-lab-project"
+
+enable_project_services = false
+enable_interconnect     = false
+enable_macsec_keys      = false
+enable_macsec           = false
+fail_open               = false
+
+interconnect_name    = "sample-macsec-interconnect"
+location             = "https://www.googleapis.com/compute/v1/projects/example-macsec-lab-project/global/interconnectLocations/iad-zone1-1"
+link_type            = "LINK_TYPE_ETHERNET_100G_LR"
+requested_link_count = 1
+customer_name        = "Example Network Lab"
+noc_contact_email    = "noc@example.invalid"
+
+# Placeholder key names only; Google generates the actual CAK and CKN server-side.
+# When configuring multiple keys, start_time is required on every key, must increase,
+# and consecutive start times must be at least 6 hours apart (max 5 keys total).
+pre_shared_keys = [
+  {
+    name       = "sample-key-name"
+    start_time = "2026-12-04T00:00:00Z"
+  }
+]
